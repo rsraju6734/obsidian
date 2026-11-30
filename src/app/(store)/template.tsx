@@ -1,0 +1,4 @@
+/** Re-mounts on every navigation: each page arrives from a lowered pose to rest (see .page-enter). */
+export default function StoreTemplate({ children }: { children: React.ReactNode }) {
+  return <div className="page-enter">{children}</div>;
+}
